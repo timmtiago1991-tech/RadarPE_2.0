@@ -1,6 +1,6 @@
 {
   "meta": {
-    "geradoEm": "16/11/2026",
+    "geradoEm": "23/11/2026",
     "janela": "últimos 30 dias",
     "baseCNPJ": "RFB/CNPJ · jan/2026",
     "fonteNoticias": "GDELT DOC API · backfill 180d"
@@ -11,101 +11,101 @@
       "nome": "Saúde",
       "cor": "#2FA98E",
       "news": {
-        "count": 34,
-        "avg90": 161,
-        "momentum": -0.79,
+        "count": 8,
+        "avg90": 242,
+        "momentum": -0.97,
         "trend": "down",
         "serie": [
           [
             "jun",
-            485
+            477
           ],
           [
             "jul",
-            230
+            0
           ],
           [
             "ago",
-            239
+            481
           ],
           [
             "set",
-            98
+            245
           ],
           [
             "out",
-            145
+            0
           ],
           [
             "nov",
-            34
+            8
           ]
         ],
         "eventos": {
-          "Tese": 1471
+          "Tese": 1211
         }
       },
       "feed": [
         [
-          "14/11",
-          "correio24horas.com.br",
-          "Roque Santeiro : no capítulo da próxima segunda - feira ( 16 ), Porcina sente ciúmes de Roque com Lulu",
+          "04/11",
+          "correiodopovo.com.br",
+          "Justiça condena 99 a indenizar vítima estuprada após ser deixada na rua por motorista de app",
           "Tese",
           [],
           ""
         ],
         [
-          "14/11",
-          "portalaz.com.br",
-          "Jovem de 18 anos sofre fraturas expostas após colidir com vaca na BR - 255",
+          "04/11",
+          "rondoniaovivo.com",
+          "URGENTE : Temporal causa destruio e deixa motociclista gravemente ferido",
           "Tese",
           [],
           ""
         ],
         [
-          "14/11",
-          "tribunadonorte.com.br",
-          "Cresce o número de casos de infarto entre mais jovens no RN",
+          "04/11",
+          "jornaldebrasilia.com.br",
+          "Lula passa por exames de rotina em São Paulo | Jornal de Brasília",
           "Tese",
           [],
           ""
         ],
         [
-          "14/11",
-          "portalaz.com.br",
-          "Servidor público é assassinado a tiros em Nazaré do Piauí",
+          "04/11",
+          "rondoniaovivo.com",
+          "PENAS PECUNIÁRIAS : TJRO destina quase R$ 6 milhões a 193 projetos sociais em Rondônia",
           "Tese",
           [],
           ""
         ],
         [
-          "13/11",
-          "tnonline.uol.com.br",
-          "Condenado por incêndio criminoso , ameaça e lesão contra mulher é preso em Faxinal",
+          "04/11",
+          "cartacapital.com.br",
+          "Justiça condena 99 a vítima de estupro que foi deixada desacordada na rua",
           "Tese",
           [],
           ""
         ],
         [
-          "13/11",
-          "acritica.com",
-          "Idoso de 84 anos é encontrado morto em Presidente Figueiredo",
+          "04/11",
+          "oglobo.globo.com",
+          "Jovem que teve garganta cortada após o resultado das eleies tem alta e se recupera bem , diz família",
           "Tese",
           [],
           ""
         ],
         [
-          "13/11",
-          "bahianoticias.com.br",
-          "Cacique Raoni é internado com infeco pulmonar no MT",
+          "03/11",
+          "fatimanews.com.br",
+          "Acidente envolvendo três veículos mobiliza equipes de emergência em Fátima do Sul",
           "Tese",
           [],
           ""
         ],
         [
-          "13/11",
-          "acritica.com",
-          "Homem é procurado por atear fogo na companheira em Parintins",
+          "03/11",
+          "odia.ig.com.br",
+          "Policial reage a assalto e mata bandido ao sair de igreja em Ramos | Rio de Janeiro",
           "Tese",
           [],
           ""
@@ -120,10 +120,10 @@
       "nome": "Educação",
       "cor": "#123FD6",
       "news": {
-        "count": 3,
-        "avg90": 1,
-        "momentum": 2.0,
-        "trend": "up",
+        "count": 0,
+        "avg90": 3,
+        "momentum": -1.0,
+        "trend": "down",
         "serie": [
           [
             "jun",
@@ -135,15 +135,15 @@
           ],
           [
             "ago",
-            0
+            5
           ],
           [
             "set",
-            0
+            3
           ],
           [
             "out",
-            3
+            0
           ],
           [
             "nov",
@@ -151,30 +151,70 @@
           ]
         ],
         "eventos": {
-          "Tese": 3
+          "Tese": 8
         }
       },
       "feed": [
         [
-          "26/10",
+          "29/09",
           "g1.globo.com",
-          "Escola São Paulo , 30ª zona eleitoral : resultado da votao em Cruz ( CE ) no 2º turno",
+          "Merenda escolar em Sumé : MP investiga desvio para trabalhadores",
           "Tese",
           [],
           ""
         ],
         [
-          "21/10",
-          "topnews.com.br",
-          "Ao voluntária entrega mais de 100 brinquedos em comunidade de Aripuan",
+          "27/09",
+          "correiodopovo.com.br",
+          "Temporal de granizo causa danos em cerca de 250 casas em SantAna do Livramento",
           "Tese",
           [],
           ""
         ],
         [
-          "21/10",
-          "arede.info",
-          "Empatia marca aes de inverno em Imbaú com o Vamos Ler",
+          "24/09",
+          "diariodoamapa.com.br",
+          "Primavera dos Museus acontece com foco no público estudantil – Diário do Amapá",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "19/08",
+          "regiaonoroeste.com",
+          "Secretaria de Agricultura de Fernandópolis promove roda de conversa sobre combate à violência contra a mulher",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "18/08",
+          "regiaonoroeste.com",
+          "Programa  Saúde no Campo  realiza edio especial com foco no combate à violência contra a mulher em Fernandópolis",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "17/08",
+          "g1.globo.com",
+          "Semana da Pátria 2026 em Santarém : confira a ordem dos desfiles",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "13/08",
+          "riotimesonline.com",
+          "Rio Theatro Municipal Stages the Ballet  Dom Quixote",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "13/08",
+          "riotimesonline.com",
+          "Colombia Tech Fest Brings an Open - Air Tech Festival to Bogotá",
           "Tese",
           [],
           ""
@@ -190,7 +230,7 @@
       "cor": "#6DBE45",
       "news": {
         "count": 0,
-        "avg90": 1,
+        "avg90": 2,
         "momentum": -1.0,
         "trend": "down",
         "serie": [
@@ -204,7 +244,7 @@
           ],
           [
             "ago",
-            2
+            4
           ],
           [
             "set",
@@ -212,7 +252,7 @@
           ],
           [
             "out",
-            0
+            2
           ],
           [
             "nov",
@@ -220,30 +260,70 @@
           ]
         ],
         "eventos": {
-          "Tese": 3
+          "Tese": 9
         }
       },
       "feed": [
         [
-          "12/09",
+          "19/10",
           "riotimesonline.com",
-          "Italian firms Algeria agricultural mechanisation 2026",
+          "Brazil Sorghum Exports Hit 790 , 800 Tons",
           "Tese",
           [],
           ""
         ],
         [
-          "10/08",
+          "19/10",
           "riotimesonline.com",
-          "Nigeria Turns to Asia for Post - Harvest Loss Solutions",
+          "Zimbabwe Geopolitics Explained : US , China , Russia 2026",
           "Tese",
           [],
           ""
         ],
         [
-          "07/08",
+          "20/09",
           "riotimesonline.com",
-          "Rwanda Suspends 14 Tanzanian Alcohol Brands in Safety Crackdown",
+          "Sadio Mané Mango Park Senegal | The Rio Times",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "25/08",
+          "riotimesonline.com",
+          "Paraguay doctors strike over health system collapse",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "25/08",
+          "riotimesonline.com",
+          "Rosario Restaurants : A 2026 Guide With Addresses",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "25/08",
+          "riotimesonline.com",
+          "Paraguay exports new markets : 75 products , 43 destinations",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "20/08",
+          "riotimesonline.com",
+          "Liberia Deportees : 1 , 200 Agreed , First 20 Arrive Today",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "29/05",
+          "brazilsun.com",
+          "From Bareilly to the Boardrooms of the World : How Invertis University Alumni Are Leading at Google , McKinsey , BAE Systems , and Beyond",
           "Tese",
           [],
           ""
