@@ -1,6 +1,6 @@
 {
   "meta": {
-    "geradoEm": "30/11/2026",
+    "geradoEm": "07/12/2026",
     "janela": "últimos 30 dias",
     "baseCNPJ": "RFB/CNPJ · jan/2026",
     "fonteNoticias": "GDELT DOC API · backfill 180d"
@@ -11,18 +11,14 @@
       "nome": "Saúde",
       "cor": "#2FA98E",
       "news": {
-        "count": 0,
+        "count": 341,
         "avg90": 81,
-        "momentum": -1.0,
-        "trend": "down",
+        "momentum": 3.21,
+        "trend": "up",
         "serie": [
           [
-            "jun",
-            480
-          ],
-          [
             "jul",
-            710
+            480
           ],
           [
             "ago",
@@ -30,82 +26,86 @@
           ],
           [
             "set",
-            77
+            242
           ],
           [
             "out",
-            166
+            0
           ],
           [
             "nov",
-            0
+            280
+          ],
+          [
+            "dez",
+            65
           ]
         ],
         "eventos": {
-          "Tese": 1433
+          "Tese": 1300
         }
       },
       "feed": [
         [
-          "10/10",
+          "07/12",
+          "gshow.globo.com",
+          "Quem Ama Cuida : sob ameaça , Diná promete entregar áudio comprometedor",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "07/12",
+          "infomoney.com.br",
+          "Bolsonaro recebe alta hospitalar e volta à prisão domiciliar após duas semanas",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "07/12",
+          "rondoniadinamica.com",
+          "Fátima Cleide relembra embates com Ivo Cassol , afirma que declarao sobre a PM foi descontextualizada e cobra destino da economia gerada pela transposio",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "07/12",
           "otempo.com.br",
-          "Capítulo 125 : Sábado , 10 / 10 , resumo de Quem Ama Cuida ( perto do fim , fase final )",
+          "Antes do último capítulo , Quem Ama Cuida prepara 5 acontecimentos que mudam a história de Brigitte",
           "Tese",
           [],
           ""
         ],
         [
-          "01/10",
-          "conexaoto.com.br",
-          "Professora Dorinha projeta hospitais privados como parceiros no atendimento pelo SUS - Conexão Tocantins",
+          "06/12",
+          "correiodopovo.com.br",
+          "Retirada de câncer de pele e cirurgia nas pálpebras : entenda os procedimentos feitos por Lula",
           "Tese",
           [],
           ""
         ],
         [
-          "01/10",
-          "g1.globo.com",
-          "Turista mexicano morre ao tentar impedir fuga de assaltantes no Rio",
+          "06/12",
+          "oglobo.globo.com",
+          "Apagamento além do nome : Relatos de ordens para omitir identidade de afegãs reacendem debate sobre repressão do Talibã",
           "Tese",
           [],
           ""
         ],
         [
-          "01/10",
-          "noticiasdatv.uol.com.br",
-          "Resumo de Por Você : Gabriel pega Vanessa e Junqueira juntos , e reao dele surpreende",
+          "06/12",
+          "diariodepernambuco.com.br",
+          "Jair Bolsonaro recebe alta após 15 dias de internao em Brasília",
           "Tese",
           [],
           ""
         ],
         [
-          "01/10",
-          "noticiasdatv.uol.com.br",
-          "Cantor Netinho é internado após recidiva de câncer :  Momento delicado",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "01/10",
-          "g1.globo.com",
-          "Hospital Materno - Infantil de Santarém já registra três partos após início dos atendimentos",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "01/10",
-          "arede.info",
-          "Cachorro é morto a tiros por PM em frente a hospital em Colombo",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "01/10",
-          "arede.info",
-          "Aliel Machado viabiliza quase R$ 1 bilhão para os Campos Gerais",
+          "06/12",
+          "cbn.globo.com",
+          "Polícia libera corpos das quatro vítimas de acidente com ônibus na BR - 040 , em Juiz de Fora",
           "Tese",
           [],
           ""
@@ -121,100 +121,100 @@
       "cor": "#123FD6",
       "news": {
         "count": 0,
-        "avg90": 3,
+        "avg90": 1,
         "momentum": -1.0,
         "trend": "down",
         "serie": [
-          [
-            "jun",
-            2
-          ],
           [
             "jul",
             6
           ],
           [
             "ago",
-            5
+            0
           ],
           [
             "set",
-            3
+            0
           ],
           [
             "out",
-            1
+            0
           ],
           [
             "nov",
             0
+          ],
+          [
+            "dez",
+            0
           ]
         ],
         "eventos": {
-          "Tese": 17
+          "Tese": 8
         }
       },
       "feed": [
         [
-          "01/10",
-          "g1.globo.com",
-          "Escolas de Petrópolis mudam horários por causa das eleies",
+          "20/07",
+          "diariodigital.com.br",
+          "Assaltantes são presos após tentativa de roubo a joalheria em São Gabriel do Oeste",
           "Tese",
           [],
           ""
         ],
         [
-          "12/09",
-          "g1.globo.com",
-          "Vacinao antirrábica em Campina Grande : veja locais do Dia D",
+          "19/07",
+          "diariodosudoeste.com.br",
+          "Primeira Escola Diocesana para Ministros Auxiliares",
           "Tese",
           [],
           ""
         ],
         [
-          "12/09",
+          "18/07",
           "tribunadonorte.com.br",
-          "Entre sanfona e sensores , alunos disputam Olimpíada de Robótica em Natal",
+          "O queijo de manteiga é um Feito Potiguar - Tribuna do Norte",
           "Tese",
           [],
           ""
         ],
         [
-          "10/09",
-          "tribunadonorte.com.br",
-          "Mostra da UFRN apresenta cursos de graduo a estudantes",
+          "17/07",
+          "gaz.com.br",
+          "FOTOS : Mostra de Trabalhos Escolares reúne 18 instituies em Vera Cruz",
           "Tese",
           [],
           ""
         ],
         [
-          "19/08",
-          "regiaonoroeste.com",
-          "Secretaria de Agricultura de Fernandópolis promove roda de conversa sobre combate à violência contra a mulher",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "18/08",
-          "regiaonoroeste.com",
-          "Programa  Saúde no Campo  realiza edio especial com foco no combate à violência contra a mulher em Fernandópolis",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "17/08",
-          "g1.globo.com",
-          "Semana da Pátria 2026 em Santarém : confira a ordem dos desfiles",
-          "Tese",
-          [],
-          ""
-        ],
-        [
-          "13/08",
+          "17/07",
           "riotimesonline.com",
-          "Rio Theatro Municipal Stages the Ballet  Dom Quixote",
+          "Smart Fit Joins Brazil Benchmark Ibovespa Stock Index",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "17/07",
+          "brazilsun.com",
+          "Chandigarh University Uttar Pradesh Signs MoUs with 36 Top Global Universities ; to provide global exposure for students",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "16/06",
+          "g1.globo.com",
+          "Festa dos Visitantes Parintins : como garantir sua pulseira",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "16/06",
+          "mundorama.net",
+          "French neocolonialism , the presence of French companies in Africa and the rising of emerging powers",
           "Tese",
           [],
           ""
@@ -229,26 +229,22 @@
       "nome": "Agro",
       "cor": "#6DBE45",
       "news": {
-        "count": 0,
-        "avg90": 1,
-        "momentum": -1.0,
+        "count": 1,
+        "avg90": 2,
+        "momentum": -0.5,
         "trend": "down",
         "serie": [
           [
-            "jun",
-            0
-          ],
-          [
             "jul",
-            5
-          ],
-          [
-            "ago",
             1
           ],
           [
+            "ago",
+            3
+          ],
+          [
             "set",
-            0
+            2
           ],
           [
             "out",
@@ -256,58 +252,78 @@
           ],
           [
             "nov",
+            1
+          ],
+          [
+            "dez",
             0
           ]
         ],
         "eventos": {
-          "Tese": 6
+          "Tese": 8
         }
       },
       "feed": [
         [
-          "04/08",
+          "27/11",
           "riotimesonline.com",
-          "Colombian Mato Grosso : Espriella Agro Plan",
+          "Harare Court Weighs 23 Borrowdale Homes",
           "Tese",
           [],
           ""
         ],
         [
-          "22/07",
+          "07/09",
           "riotimesonline.com",
-          "Cementos Pacasmayo Profit Jumps 58 % on Peru Rebound",
+          "Latin American Pulse : Sovereignty , Fear , Fiesta",
           "Tese",
           [],
           ""
         ],
         [
-          "18/07",
+          "05/09",
           "riotimesonline.com",
-          "IMF and Washington back Colombia fiscal - deficit fix plan",
+          "Senegal economy faces Moody Caa2 downgrade over oil cash",
           "Tese",
           [],
           ""
         ],
         [
-          "18/07",
+          "17/08",
           "riotimesonline.com",
-          "Oaxaca Mezcal Fair Opens with Free Shuttles for Guelaguetza 2026",
+          "Molinos Agro and ACA Soy Crushing Plant Is a First in Twelve Years",
           "Tese",
           [],
           ""
         ],
         [
-          "16/07",
+          "14/08",
           "riotimesonline.com",
-          "Africa moves up the value chain will the West keep pace ?",
+          "El Salvador - Belize Trade Deal Opens 400 Tariff Lines",
           "Tese",
           [],
           ""
         ],
         [
-          "16/07",
+          "13/08",
           "riotimesonline.com",
-          "Strait of Hormuz Crisis : Latin America Energy Leverage",
+          "Vaca Muerta Electric Fracturing : YPF and Halliburton Deploy Zeus",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "24/07",
+          "riotimesonline.com",
+          "Guadalajara October Festivals 2026 : 31 Days of Music",
+          "Tese",
+          [],
+          ""
+        ],
+        [
+          "11/06",
+          "brazilsun.com",
+          "Assam : Youth turns scientific Eri silk and mushroom farming into lakhs",
           "Tese",
           [],
           ""
